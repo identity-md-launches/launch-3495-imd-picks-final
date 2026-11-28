@@ -1,0 +1,6 @@
+# Path budget: only these generated or local paths are excluded from Git.
+node_modules/
+.cache/
+.npm/
+test/scratch/
+*.tgz
